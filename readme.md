@@ -19,4 +19,4 @@ An AI-powered productivity assistant built with n8n and Groq.
 
 ## Workflow Preview
 
-![chatbot_workflow.png.png](workflow-screenshot.png)
+![Workflow_screenshot](workflow-screenshot.png)
